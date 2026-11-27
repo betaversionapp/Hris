@@ -1,0 +1,8 @@
+{
+  "name": "HRIS - Sistem Absensi & Manajemen Karyawan",
+  "description": "Sistem Absensi, Pengajuan Cuti, Direktori Karyawan, Laporan Excel, Slip Gaji, dan Pengaturan HRIS.",
+  "requestFramePermissions": [
+    "camera",
+    "geolocation"
+  ]
+}
